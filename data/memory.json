@@ -1,0 +1,363 @@
+[
+  {
+    "name": "Corsair Vengeance RGB 32 GB",
+    "price": 94.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 2.968,
+    "color": "Black",
+    "first_word_latency": 12,
+    "cas_latency": 36,
+    "image_url": "https://serpapi.com/images/url/M4hgqXicDclLDoIwFADAEwmoEZHEGFABwVRtCGVbyjdoKfQh9CZezdvobOf7qQGEtHW94GxQAop8ARlfa5UECg3TWPfSZd0J0fDq0O__Zzso3_nskYv4ZLrkGrlvq51HpG5e4YlpitCQeLK8UPNIfWaE2xYTlWArqDLKjcDCsp9A1DNHKSnPoY83reuslnAnJjBI--cYPxSffi7IN3Y",
+    "image_match_title": "Corsair Vengeance RGB CMH32GX5M2B6000C30W memory module 32 GB 2 x 16 GB DDR4 6000 MHz",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Corsair Vengeance RGB 32 GB PC component&prds=productid:15950407143920803411,headlineOfferDocid:15950407143920803411,imageDocid:13623739880409404079,rds:PC_5131055863659036223|PROD_PC_5131055863659036223,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "G.Skill Flare X5 32 GB",
+    "price": 89.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 2.812,
+    "color": "Black",
+    "first_word_latency": 12,
+    "cas_latency": 36,
+    "image_url": "https://serpapi.com/images/url/kO6mIHicDclJDoIwAADAF7FIWSyJMYAEhIhUvMjFlLJqKC1UUR7lf_yNznW-n1YINtmKUlEyvpmoSkkUVJObSWDREZkMvTK1A2MdbbZ88z_bSUoYkExfqDSa1g0-EfT0rEdH7bUCDVBxh1xuxOY1TmYGkvNiWlzcwYPuXRVeUAbzCPA-jAytGJddQNUc5nNdxV5e1TU2fL1FvUR9JzmI8OT4U9ilXltqOOXr-geVxzwJ",
+    "image_match_title": "G.Skill Flare X5 F5-6000J3038F16GH2-FX5 memory module 32 GB 2 x 16 GB DDR5 6000 MT/s 288-pin DIMM",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=G.Skill Flare X5 32 GB PC component&prds=catalogid:16779731540573233379,productid:16127671439297840786,headlineOfferDocid:9258295402503095776,imageDocid:13282022834091055242,rds:PC_9135428300384445282|PROD_PC_9135428300384445282,gpcid:9135428300384445282,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Corsair Vengeance LPX 16 GB",
+    "price": 45.99,
+    "speed": [
+      4,
+      3200
+    ],
+    "modules": [
+      2,
+      8
+    ],
+    "price_per_gb": 2.874,
+    "color": "Black / Yellow",
+    "first_word_latency": 10,
+    "cas_latency": 16,
+    "image_url": "https://serpapi.com/images/url/DU_1THicDcltCoIwAADQE6Vm2lKI0CQh_CxF7J9O3Szc5jZFO0636jb1_r7vB0vJhK2qLYF8ZbJtNrImOwUJWckeKpAOqsCUsZ6g03j8n-1EjeXDG2rde_IQKCgrEwAKztHiLV0esueQ8bdWx0YB8JU6MazglqeHF9OtlTa1F5og2elTUBl8dV0x-6i81F0x5ymfIGA4c_bluLDMSpuVhL32A1QZOl0",
+    "image_match_title": "Corsair RAM Vengeance LPX Ddr4 4x4GB 16-18-18-35 - Electronics",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Corsair Vengeance LPX 16 GB PC component&prds=productid:13372430922661896280,headlineOfferDocid:13372430922661896280,imageDocid:13813927031036355495,rds:PC_7775530680893226337|PROD_PC_7775530680893226337,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Corsair Vengeance 32 GB",
+    "price": 129.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 4.062,
+    "color": "Black / Gray",
+    "first_word_latency": 10,
+    "cas_latency": 30,
+    "image_url": "https://serpapi.com/images/url/GcpmInicDclJDoIwAADAFwmkGBUSYySyi8hSBS4ECpa6lAo1pL7K7_gbnet8Px3nbNRluaVoEIy3zYzXFEh45BUnSEL9Qx67njFC8ea5_p--PTSajRKzIizYHfPA9cglsd5Rkod7-KLgjc7u8tqn-HRUUpAVsVGm1nLMqpvwwUlRa3g38wer5rYLgYYnUHtMpcSbtD3wcdaasAnLIh2CziWLlS8EHKIOxsIxnNCffotPPlk",
+    "image_match_title": "CORSAIR Vengeance RGB Memory module 32 GB 2 x 16 GB DDR5 6000 MT/s",
+    "image_product_url": null
+  },
+  {
+    "name": "TEAMGROUP T-Create Expert 32 GB",
+    "price": 98.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 3.093,
+    "color": "Black",
+    "first_word_latency": 10,
+    "cas_latency": 30,
+    "image_url": "https://serpapi.com/images/url/6i1-8HicDclZEsEwAADQE9GxRJcZYwjTWqYlUdSPkaRNg6ZLIupWruM2vN_3_eRaV8qzrFTS5l3plHU0kf0uV_qqBe3SsrBUXlaVkHxSj__nTUPm-hTH86CzFcEMu5ikhxwmDNdXlRXPm1z6gzayUdI0j5YXBsL-M3UJUPRlk81lw3oZ2J2z6FU_CO6xxuzvI7NeRQA5JwmVjZQZxeFiuhq2RwHdQcsdJBirAQgM_wHP6z8V",
+    "image_match_title": "TEAMGROUP 48GB T-Create Expert DDR5 6400 MHz UDIMM Memory Kit (2 x 24GB, White)",
+    "image_product_url": null
+  },
+  {
+    "name": "Corsair Vengeance LPX 32 GB",
+    "price": 77.98,
+    "speed": [
+      4,
+      3600
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 2.437,
+    "color": "Black / Yellow",
+    "first_word_latency": 10,
+    "cas_latency": 18,
+    "image_url": "https://serpapi.com/images/url/THNg7HicDcnbCoIwAADQL1KDhTohQifdSM0Lkb6IzvvSbTkz-5z-qr-p83q-n0YINhqKUg74sTBRFpLIByDXo8hEi2VMe2VsKGPtUG_55n-G6RZwjyO_16bFcZCdXUK7pRoHNWi7Wb29XxKYVFFx5KY7WNFGDdFsOXrFuwSz4LiK53U1kcHUUqI9oxM0Cb_nh9m3dS85px0idXG1wgDqHiU2in9e1zn6",
+    "image_match_title": "Corsair Vengeance CMK32GX5M2B6000C30 memory module 32 GB 2 x 16 GB DDR5 6000 MHz",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Corsair Vengeance LPX 32 GB PC component&prds=productid:14308527615563589206,headlineOfferDocid:14308527615563589206,imageDocid:3789515941003995467,rds:PC_5697683208896503924|PROD_PC_5697683208896503924,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Crucial Pro Overclocking 32 GB",
+    "price": 84.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 2.656,
+    "color": "Black",
+    "first_word_latency": 12,
+    "cas_latency": 36,
+    "image_url": "https://serpapi.com/images/url/XTB_THicDclRCoIwAADQE6WGuaUQkTOFtMRCDX9C59qk3JYbSt6mY3Wber_v-2FaS-WZJuF4eEtN2oVuuG1QpWvdYQOL3lRMSNlxun1t_uftTq0b4XOv5oHZ-d1JKpshHV85qFKyQHtYQDEGcAmOpUvKKa9FcHDS5AGsZ8aziHQXa41cn96Q7aB0wjjJceFMoI1ZXDVjKCoIqEx8viKhNWc_xVs39w",
+    "image_match_title": "Crucial Pro Overclocking RAM Module cp16g60c36u5b",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Crucial Pro Overclocking 32 GB PC component&prds=catalogid:11294797990401782750,productid:17693233198456931064,headlineOfferDocid:1506476421452370710,imageDocid:10002125147595499323,rds:PC_5925906338755503499|PROD_PC_5925906338755503499,gpcid:12648670754062641385,mid:576462914860316790,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "G.Skill Trident Z5 RGB 64 GB",
+    "price": 234.99,
+    "speed": [
+      5,
+      6400
+    ],
+    "modules": [
+      2,
+      32
+    ],
+    "price_per_gb": 3.672,
+    "color": "Black / Silver",
+    "first_word_latency": 10,
+    "cas_latency": 32,
+    "image_url": "https://serpapi.com/images/url/5b5iunicDcnRCoIwFADQL0oLQUmIyMgkZQ-1WfaWU9wa2-70MvGxz-xv6rye70cgwpSGYW_4uAD23QpbEwXDhC-UPOBWh5OwANIMe7f7X3og3fbMqWFzW0TK56OhSeMblelH_c5UUlSgaCza29rkd8-grGK3WZjVT3WtOScXidq5E6mLIy1h_gGjVC_L",
+    "image_match_title": "G.Skill Trident Z5 RGB F5-6000J2836G32GX2-TZ5RK memory module 64 GB 2 x 32 GB DDR5",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=G.Skill Trident Z5 RGB 64 GB PC component&prds=catalogid:12413568739440040027,productid:6793070237272318084,headlineOfferDocid:12835948481629622927,imageDocid:10174285604641837923,rds:PC_8927333683178555617|PROD_PC_8927333683178555617,gpcid:8927333683178555617,mid:576462567086820603,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Corsair Vengeance RGB 64 GB",
+    "price": 229.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      32
+    ],
+    "price_per_gb": 3.594,
+    "color": "Black",
+    "first_word_latency": 10,
+    "cas_latency": 30,
+    "image_url": "https://serpapi.com/images/url/hCLe9HicDclJDoIwAADAFxUKBAwkxohBRESkgNuFQMse1lZRXuV3_I3Odb6fgrGeajyftnh89ywlgCWtyOWUxazEHO4anhZd35dtvhqW_9PWR6Ka2HPzwGiskwMOxYbo3bUM0xAGgimICFgzlZGvQB0R-ywPz9wLq1kCdk0eTSVldVtOYYLqC0T6FkkRxOxG9sqsD5SqWbQgdHK6F4x3EAm-8coE9z57gQXccfR-VK898g",
+    "image_match_title": "Corsair Vengeance RGB 64 GB (2X32) DDR5 6000MHz RAM Memory (CL40, Black) – CMH64GX5M2D6000C40",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Corsair Vengeance RGB 64 GB PC component&prds=productid:10368651738310577081,headlineOfferDocid:10368651738310577081,imageDocid:10776663728434371338,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "TEAMGROUP T-Force Delta RGB 32 GB",
+    "price": 105.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 3.312,
+    "color": "White",
+    "first_word_latency": 10,
+    "cas_latency": 30,
+    "image_url": "https://serpapi.com/images/url/d62RvHicu1mXUVJSUGylr5-al1xUWVCSmqJbkpRnqJdeXJJYkpmsl5yfq1-ckV9QkJmXbl9oC5SzcvRLsXRPDkmpSAlMdjfzSyxIDY0oL_Zyzw-JqnJ1NjPw8coLjzSIyHJxLErzdg9JjTAwyc-qCqmwyDH3cY9wLEv3i0pKyjTxNYkKzQAA90gtmQ",
+    "image_match_title": "Team Group T-FORCE Delta RGB memory module 32 GB 2 x 16 GB DDR5",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=TEAMGROUP T-Force Delta RGB 32 GB PC component&prds=catalogid:10315321183796755507,productid:3565636067354512163,headlineOfferDocid:3766746262484308484,imageDocid:14215961896883608417,rds:PC_2549798121436363958|PROD_PC_2549798121436363958,gpcid:2549798121436363958,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Patriot Viper Venom 32 GB",
+    "price": 85.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 2.687,
+    "color": "Black / White",
+    "first_word_latency": 10,
+    "cas_latency": 30,
+    "image_url": "https://serpapi.com/images/url/kYoWmnicDclRCoIwAADQE00LjUyIUEjDUFwmOH9EN5umbtNNzI7TrbpNvd_3_TRKCWnres3wtApVE6AqZmhUqlK1WMN80GXDhWgZPY3H_9lORA4-vjNaLddxsxZmzOdth8BEXERe6UieOSLWOzJ9p0vJAqvs5puJ40zvhQfSjMKshsnFAzCCgGb92dvvwiVBMAZdXz4M5ea-YQ1zirD0gqIRP3kfOh4",
+    "image_match_title": "Viper Venom 32GB (2 x 16GB) DDR5 SDRAM Memory Kit - For Motherboard - 32 GB",
+    "image_product_url": null
+  },
+  {
+    "name": "Corsair Vengeance RGB Pro 32 GB",
+    "price": 115,
+    "speed": [
+      4,
+      3600
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 3.594,
+    "color": "Black",
+    "first_word_latency": 10,
+    "cas_latency": 18,
+    "image_url": "https://serpapi.com/images/url/WX0X0XicDclJDoIwAADAF7FVRSQxpiAKFoiJUtCLYbNghQKtC8_yOf5G5zrfTyVEx01FKdt8GDtRFpLIWiATLlJR53LOGoVXrOvqlqz65f9MGBaLbX687aE9859r4GnXOyI3SZugvgxZBHcGn1vRSTvSAJ3TxD3FSMIYbA4RZY5KkNWgrWdDPeHOBRrUiC72lD4J814uH5JZ1jwoTnX1rfejpcbvKgCHEWMUWzpM_eAHRhg9DQ",
+    "image_match_title": "CORSAIR Vengeance RGB 32GB (2 x 16GB) DDR5 6400 (PC5 51200) PC RAM 288-Pin Desktop | 16 GB | 32 GB",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Corsair Vengeance RGB Pro 32 GB PC component&prds=productid:7597509015718589194,headlineOfferDocid:7597509015718589194,imageDocid:9884677982089694266,rds:PC_5697683208896503924|PROD_PC_5697683208896503924,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "TEAMGROUP T-Force Delta RGB 32 GB",
+    "price": 105.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 3.312,
+    "color": "Black",
+    "first_word_latency": 10,
+    "cas_latency": 30,
+    "image_url": "https://serpapi.com/images/url/d62RvHicu1mXUVJSUGylr5-al1xUWVCSmqJbkpRnqJdeXJJYkpmsl5yfq1-ckV9QkJmXbl9oC5SzcvRLsXRPDkmpSAlMdjfzSyxIDY0oL_Zyzw-JqnJ1NjPw8coLjzSIyHJxLErzdg9JjTAwyc-qCqmwyDH3cY9wLEv3i0pKyjTxNYkKzQAA90gtmQ",
+    "image_match_title": "Team Group T-FORCE Delta RGB memory module 32 GB 2 x 16 GB DDR5",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=TEAMGROUP T-Force Delta RGB 32 GB PC component&prds=catalogid:10315321183796755507,productid:3565636067354512163,headlineOfferDocid:3766746262484308484,imageDocid:14215961896883608417,rds:PC_2549798121436363958|PROD_PC_2549798121436363958,gpcid:2549798121436363958,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Corsair Vengeance RGB 32 GB",
+    "price": 95.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 3,
+    "color": "White / Silver",
+    "first_word_latency": 12,
+    "cas_latency": 36,
+    "image_url": "https://serpapi.com/images/url/M4hgqXicDclLDoIwFADAEwmoEZHEGFABwVRtCGVbyjdoKfQh9CZezdvobOf7qQGEtHW94GxQAop8ARlfa5UECg3TWPfSZd0J0fDq0O__Zzso3_nskYv4ZLrkGrlvq51HpG5e4YlpitCQeLK8UPNIfWaE2xYTlWArqDLKjcDCsp9A1DNHKSnPoY83reuslnAnJjBI--cYPxSffi7IN3Y",
+    "image_match_title": "Corsair Vengeance RGB CMH32GX5M2B6000C30W memory module 32 GB 2 x 16 GB DDR4 6000 MHz",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Corsair Vengeance RGB 32 GB PC component&prds=productid:15950407143920803411,headlineOfferDocid:15950407143920803411,imageDocid:13623739880409404079,rds:PC_5131055863659036223|PROD_PC_5131055863659036223,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Silicon Power GAMING 16 GB",
+    "price": 32.97,
+    "speed": [
+      4,
+      3200
+    ],
+    "modules": [
+      2,
+      8
+    ],
+    "price_per_gb": 2.061,
+    "color": "Black / Gray",
+    "first_word_latency": 10,
+    "cas_latency": 16,
+    "image_url": "https://serpapi.com/images/url/q6M6RXicu9mYUVJSUGylr5-al1xUWVCSmqJbkpRnqJdeXJJYkpmsl5yfq1-ckV9QkJmXbl9oC5SzcvRLsXRPDvYozklOrczxL8zL8Q_PK7Vwjy9PdCnId_byKPMtDA0sTAkpj7JwTAs2MEgyywgOrfQodfcJzfaPcnLOdcpwLTR1CS3Pdg42zQcAtUQvbA",
+    "image_match_title": "Silicon Power XPOWER Turbine RGB memory module 16 GB DDR4 3200 MHz",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Silicon Power GAMING 16 GB PC component&prds=catalogid:17373676422496046724,productid:10255395343240065356,headlineOfferDocid:5971957855260519441,imageDocid:2444615735395042097,rds:PC_4901340552861644114|PROD_PC_4901340552861644114,gpcid:4901340552861644114,mid:576462557540184118,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "TEAMGROUP T-Force Vulcan Z 16 GB",
+    "price": 38.99,
+    "speed": [
+      4,
+      3200
+    ],
+    "modules": [
+      2,
+      8
+    ],
+    "price_per_gb": 2.437,
+    "color": "Black",
+    "first_word_latency": 10,
+    "cas_latency": 16,
+    "image_url": "https://serpapi.com/images/url/NEWccHicDcldCoIwAADgE6Uuw5oQkYnR8ocUNXuRmjqnOWdbksfpWN0mX76X7_etpeTCVNWS4dfEZVks5IMBhQh5lxQruO9UUfecU0Z2w3Y-c-8X8IijRdwLpJMnsJwcBgnV0g9J31ZYtDYpM53qDvbzECQXgKHRBCdv8PXZyDtQjxHNaDqUVXBlIzbkdbm-njXUxjfcVKMb9TDmE3H5Eo6bP8ZjOIY",
+    "image_match_title": "Team Group NEW Teamgroup T-Force Vulcan Z 480 GB SSD SLC Cache 3D NAND SATA T253TZ480G0C101 - New Electronics",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=TEAMGROUP T-Force Vulcan Z 16 GB PC component&prds=productid:17783686241858035280,headlineOfferDocid:17783686241858035280,imageDocid:614867183604435617,rds:PC_4671367805251833303|PROD_PC_4671367805251833303,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Corsair Vengeance LPX 32 GB",
+    "price": 71.98,
+    "speed": [
+      4,
+      3200
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 2.249,
+    "color": "Black / Yellow",
+    "first_word_latency": 10,
+    "cas_latency": 16,
+    "image_url": "https://serpapi.com/images/url/THNg7HicDcnbCoIwAADQL1KDhTohQifdSM0Lkb6IzvvSbTkz-5z-qr-p83q-n0YINhqKUg74sTBRFpLIByDXo8hEi2VMe2VsKGPtUG_55n-G6RZwjyO_16bFcZCdXUK7pRoHNWi7Wb29XxKYVFFx5KY7WNFGDdFsOXrFuwSz4LiK53U1kcHUUqI9oxM0Cb_nh9m3dS85px0idXG1wgDqHiU2in9e1zn6",
+    "image_match_title": "Corsair Vengeance CMK32GX5M2B6000C30 memory module 32 GB 2 x 16 GB DDR5 6000 MHz",
+    "image_product_url": "https://www.google.com/search?ibp=oshop&q=Corsair Vengeance LPX 32 GB PC component&prds=productid:14308527615563589206,headlineOfferDocid:14308527615563589206,imageDocid:3789515941003995467,rds:PC_5697683208896503924|PROD_PC_5697683208896503924,pvt:hg&hl=en&gl=us&udm=28"
+  },
+  {
+    "name": "Kingston FURY Beast 32 GB",
+    "price": 122.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      16
+    ],
+    "price_per_gb": 3.843,
+    "color": "Black",
+    "first_word_latency": 10,
+    "cas_latency": 30,
+    "image_url": "https://serpapi.com/images/url/OYB54nicDclLDoIwFADAEykt-AkkxqAYDCiIaNAVgYJtg1Aoj4-eyut4G53tfD8MoG4NRckrIl815NkE0gpNaQsJcDIlolRaJuqaV3TdrP5nmF6m2ySI9RT7XXNHbjaL5ci0KhqlmOMuNB20S5rnAR5xHy0vR9vpX1QurI1GClB3AVZFu79v-XmxZ7IM-9Hl5yDrzWthsUJFNLdNX3sPcgLyFA83bCHXd7wgHzm9DT-4lT8w",
+    "image_match_title": "Kingston KF556C40BB-32 32GB Fury Beast DDR5 Memory",
+    "image_product_url": null
+  },
+  {
+    "name": "G.Skill Trident Z5 Neo RGB 64 GB",
+    "price": 207.99,
+    "speed": [
+      5,
+      6000
+    ],
+    "modules": [
+      2,
+      32
+    ],
+    "price_per_gb": 3.25,
+    "color": "Black / Silver",
+    "first_word_latency": 10,
+    "cas_latency": 30,
+    "image_url": "https://serpapi.com/images/url/XktionicDcntDkJQGADgK0IKc2ytmdBWodLX-WMl6T12HB-vlIvqfrqbev4-388DsWotRcnKtHlXmN0kvJYTOW_xgpDKqeBK-xBVBWU-q6f_s-zgRvx04-kH6ah75WitTfLBPS67KOoBi1wsdhoNwOZsrJJY3RPAuUi2y5jZwHVKgJuOUW_PpC9Whr9jput35oJTFg9N6GVOKIX9_indX6IwMGRAXbWA4bQeJ878B81iPSA",
+    "image_match_title": "G.Skill Trident Z5 Neo RGB DDR5 48 GB",
+    "image_product_url": null
+  }
+]
