@@ -4,9 +4,86 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
     <title>Document</title>
 </head>
-<body>
-    
+<body class="m-0 min-h-screen bg-slate-300 p-0 text-white">
+
+    <header class="relative border-b border-slate-200 bg-slate-200 text-black ">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5" >
+            <a href="./index.html" class="text-2xl font-black tracking-wider">
+                TECH<span class="text-blue-500">STORE</span>
+            </a>
+
+            <ul class="hidden items-center gap-8 text-sm font-medium md:flex">
+                <li><a href="./index.html" class="text-blue-500">Home</a></li>
+                <li><a href="./products.html" class="transition hover:text-blue-500">Products</a></li>
+                <li><a href="./products.html#categories" class="transition hover:text-blue-500">Categories</a></li>
+                <li><a href="./about-us.html" class="transition hover:text-blue-500">About</a></li>
+                <li><a href="./contact-us.html" class="transition hover:text-blue-500">Contact</a></li>
+            </ul>
+
+            <div class="flex items-center gap-2">
+                <a href="./products.html"
+                    class="hidden rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-blue-700 md:block">
+                    Shop Now
+                </a>
+
+                <button id="theme-toggle" type="button"
+                    class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-200 text-slate-600 shadow-sm transition hover:border-blue-200 hover:bg-blue-50 hover:text-blue-600 :border-neutral-700"
+                    aria-label="Switch to light theme" title="Light theme">
+                    <i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i>
+                </button>
+
+                <button id="menu-btn" type="button"
+                    class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 transition hover:bg-slate-100 md:hidden">
+                    <span  class="relative block h-4 w-[22px]" aria-hidden="true">
+                        <span id="top-bar"
+                            class="absolute left-0 top-0 h-0.5 w-[22px] rounded-full bg-slate-700 transition-all duration-200"></span>
+                        <span id="middle-bar"
+                            class="absolute left-0 top-[7px] h-0.5 w-[22px] rounded-full bg-slate-700 transition-all duration-150"></span>
+                        <span id="bottom-bar"
+                            class="absolute left-0 top-[14px] h-0.5 w-[22px] rounded-full bg-slate-700 transition-all duration-200"></span>
+                    </span>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu"
+            class="absolute left-0 top-full z-50 hidden w-full border-t border-slate-200 bg-slate-200 text-slate-900 shadow-xl md:hidden">
+            <ul class="flex flex-col gap-1 px-6 py-5">
+                <li><a href="./index.html"
+                        class="flex items-center gap-3 rounded-lg bg-blue-50 px-4 py-3 font-medium text-blue-600">
+                        <i class="fa-solid fa-house w-5"></i>Home
+                    </a></li>
+                <li><a href="./products.html"
+                        class="flex items-center gap-3 rounded-lg px-4 py-3 font-medium text-slate-600 transition hover:bg-slate-100 hover:text-blue-600 ">
+                        <i class="fa-solid fa-store w-5"></i>Products
+                    </a></li>
+                <li><a href="./products.html#categories"
+                        class="flex items-center gap-3 rounded-lg px-4 py-3 font-medium text-slate-600 transition hover:bg-slate-100 hover:text-blue-600">
+                        <i class="fa-solid fa-layer-group w-5"></i>Categories
+                    </a></li>
+                <li><a href="./about-us.html"
+                        class="flex items-center gap-3 rounded-lg px-4 py-3 font-medium text-slate-600 transition hover:bg-slate-100 hover:text-blue-600">
+                        <i class="fa-solid fa-circle-info w-5"></i>About
+                    </a></li>
+                <li><a href="./contact-us.html"
+                        class="flex items-center gap-3 rounded-lg px-4 py-3 font-medium text-slate-600 transition hover:bg-slate-100 hover:text-blue-600">
+                        <i class="fa-solid fa-envelope w-5"></i>Contact
+                    </a></li>
+                <li class="mt-3 border-t border-slate-200 pt-4">
+                    <a href="./products.html"
+                        class="flex items-center justify-center gap-2 rounded-lg bg-blue-600 px-4 py-3 font-bold text-slate-200 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-blue-700">
+                        <i class="fa-solid fa-cart-shopping"></i>Shop Now
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+
+
+    <script type="module" src="./src/js/app.js"></script>
 </body>
 </html>
