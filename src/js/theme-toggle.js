@@ -2,6 +2,7 @@ export function initThemeToggle() {
   const toggleButton = document.getElementById("theme-toggle");
   const themeIcon = document.getElementById("theme-icon");
 
+  // Keep the icon and accessible labels in sync with the active theme.
   const updateThemeButton = () => {
     const isDark = document.documentElement.dataset.theme === "dark";
     themeIcon?.classList.toggle("fa-sun", isDark);
@@ -13,6 +14,7 @@ export function initThemeToggle() {
     toggleButton?.setAttribute("title", isDark ? "Light theme" : "Dark theme");
   };
 
+  // Start with the current theme, then persist each user-selected change.
   updateThemeButton();
 
   toggleButton?.addEventListener("click", () => {
