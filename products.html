@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Page metadata and stylesheets -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <title>Tech Store - Contact</title>
+
+    <!-- Initialize the saved theme before the page renders -->
+    <script>
+        try {
+            document.documentElement.dataset.theme = localStorage.getItem("tech-store-theme") || "light";
+        } catch {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+</head>
+
+<body class="m-0 min-h-screen p-0 bg-slate-200 text-black dark:bg-neutral-950 dark:text-white">
+    <!-- Header -->
+    <div id="header"></div>
+
+    <main>
+        <!-- Product hero-->
+        <section class="relative overflow-hidden bg-slate-950 px-6 py-6 text-white md:py-8">
+            <div class="absolute inset-0 opacity-20"
+                style="background-image: radial-gradient(circle at 75% 20%, #2563eb 0, transparent 24%), radial-gradient(circle at 20% 90%, #1d4ed8 0, transparent 22%);">
+            </div>
+            <div class="mx-auto max-w-7xl">
+                <nav class="my-4 text-sm text-slate-400">
+                    <a href="./index.html" class="transition hover:text-white">Home</a>
+                    <span class="mx-2" aria-hidden="true">/</span>
+                    <span class="text-white">Products</span>
+                </nav>
+                <div class="relative mx-auto max-w-7xl">
+                    <p class="text-sm font-bold uppercase tracking-[0.2em] text-blue-400">Find your parts</p>
+                    <h1 class="mt-2 max-w-3xl text-3xl font-black tracking-tight md:text-4xl">PC Components
+                    </h1>
+                    <p class="mt-3 max-w-2xl text-base leading-7 text-slate-300 md:text-lg">
+                        Compare components by category, price, and specs to start planning your next build.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <!-- Initialize shared page interactions -->
+    <script type="module" src="./src/js/app.js"></script>
+</body>
+
+</html>
