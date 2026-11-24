@@ -21,7 +21,7 @@ function setActiveNavigationLink() {
   navigationLinks.forEach((link) => {
     const linkPath = new URL(link.href).pathname;
     if (linkPath === currentPath) {
-      link.classList.add("text-blue-500", "dark:text-blue-400");
+      link.classList.add("text-blue-500", "dark:text-blue-400", "transition-colors", "duration-300");
     }
   });
 }
