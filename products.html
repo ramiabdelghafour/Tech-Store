@@ -8,7 +8,7 @@
     <meta name="description" content="Browse PC components and find the right parts for your next build.">
     <link href="./src/output.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
-    <title>Tech Store - Contact</title>
+    <title>PC Components | Tech Store</title>
     <!-- Initialize the saved theme before the page renders -->
     <script>
         try {
@@ -19,7 +19,8 @@
     </script>
 </head>
 
-<body class="m-0 min-h-screen p-0 bg-slate-200 text-black transition-colors duration-300 dark:bg-neutral-950 dark:text-white">
+<body
+    class="m-0 min-h-screen p-0 bg-slate-200 text-black transition-colors duration-300 dark:bg-neutral-950 dark:text-white">
     <!-- Header -->
     <div id="header"></div>
 
@@ -56,7 +57,8 @@
                     </span>
                     <div>
                         <p id="" class="text-2xl font-black leading-none">9</p>
-                        <p class="transition-colors duration-300 mt-1.5 text-sm text-slate-500 dark:text-slate-400">Product categories</p>
+                        <p class="transition-colors duration-300 mt-1.5 text-sm text-slate-500 dark:text-slate-400">
+                            Product categories</p>
                     </div>
                 </div>
                 <div
@@ -67,7 +69,8 @@
                     </span>
                     <div>
                         <p id="" class="text-2xl font-black leading-none">181</p>
-                        <p class="mt-1.5 text-sm text-slate-500 transition-colors duration-300 dark:text-slate-400">Components to explore</p>
+                        <p class="mt-1.5 text-sm text-slate-500 transition-colors duration-300 dark:text-slate-400">
+                            Components to explore</p>
                     </div>
                 </div>
                 <div
@@ -78,7 +81,8 @@
                     </span>
                     <div>
                         <p id="" class="font-black">Build your shortlist</p>
-                        <p class="mt-1.5 text-sm text-slate-500 transition-colors duration-300 dark:text-slate-400">Filter by category, price, or
+                        <p class="mt-1.5 text-sm text-slate-500 transition-colors duration-300 dark:text-slate-400">
+                            Filter by category, price, or
                             specs.</p>
                     </div>
                 </div>
@@ -101,6 +105,64 @@
                     </label>
                 </div>
 
+
+                <div class="grid items-start gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
+                    <aside class="bg-white rounded-2xl p-5 dark:bg-neutral-900">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-bold">Filters</h3>
+                            <button
+                                class="text-sm font-semibold text-blue-700 hover:text-blue-500 dark:text-blue-400">Clear
+                                all</button>
+                        </div>
+
+                        <fieldset class="mt-6">
+                            <legend class="text-sm font-bold">Category</legend>
+                            <div id="category-filters"
+                                class="mt-3 grid gap-3 text-sm text-slate-600 dark:text-slate-300">
+                                <p>
+                                    Loading categories…
+                                </p>
+                                <!-- <label class="flex items-center justify-between gap-3 cursor-pointer">
+                                <input type="checkbox" class="h-4 w-4 accent-blue-600" name="category"
+                                    value="video-card">
+                                <span class="flex flex-1 items-center justify-between">
+                                    <span>Graphics cards</span>
+                                    <span class="text-slate-400">20</span>
+                                </span>
+                            </label> -->
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="mt-6 border-t border-slate-200 pt-5 dark:border-neutral-800">
+                            <legend class="text-sm font-bold">Price range</legend>
+                            <div class="grid grid-cols-2 gap-3">
+                                <label class="grid gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                                    Min price
+                                    <span
+                                        class="flex h-10 items-center border border-slate-200 rounded-lg bg-white px-2 dark:border-neutral-700 dark:bg-neutral-950">
+                                        <span>$</span>
+                                        <input id="min-price" 
+                                            class="min-w-0 w-full bg-transparent px-1 outline-none text-sm text-slate-900 dark:text-white" 
+                                            type="number" min="0" step="1"
+                                            inputmode="decimal" placeholder="0">
+                                    </span>
+                                </label>
+                                 <label class="grid gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                                    Max price
+                                    <span
+                                        class="flex h-10 items-center border border-slate-200 rounded-lg bg-white px-2 dark:border-neutral-700 dark:bg-neutral-950">
+                                        <span>$</span>
+                                        <input id="max-price" 
+                                            class="min-w-0 w-full bg-transparent px-1 outline-none text-sm text-slate-900 dark:text-white" 
+                                            type="number" min="0" step="1"
+                                            inputmode="decimal" placeholder="0">
+                                    </span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                    </aside>
+                </div>
             </div>
         </section>
 
